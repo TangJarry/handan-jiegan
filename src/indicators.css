@@ -1,0 +1,175 @@
+/* Put a recognizable symbol next to its label, never in place of the label. */
+.k-symbol,.mini-symbol,.metric-icon,.map-glyph,.weather-state,.column-hint,
+.mini-label,.channel-label,.issue-label{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.kpis .kpi{justify-content:center;padding-block:8px}
+.k-symbol,.pred .mini-symbol{
+ width:31px;height:31px;flex:none;border-radius:10px;
+ border:1px solid color-mix(in srgb,currentColor 29%,transparent);
+ background:linear-gradient(145deg,color-mix(in srgb,currentColor 17%,transparent),color-mix(in srgb,currentColor 4%,transparent));
+ box-shadow:inset 0 1px 1px #efffff12,0 3px 12px #06162150
+}
+.k-title{gap:10px;color:#d7e8ef}
+.k-title .k-symbol{color:var(--accent)}
+.k-title .k-symbol .ic{display:block;margin:0;width:20px;height:20px;transform:none}
+.kpis .kpi .k-num{margin-block:6px 4px}
+.k-title>.ic{opacity:.75}
+.channel-label{color:inherit;white-space:nowrap}
+.channel-label .ic{color:var(--tone);flex:none}
+.donutrow .channel-label{gap:9px}
+.donutrow .channel-label .ic{width:19px;height:19px}
+.badge{gap:5px;padding:3px 8px;line-height:1.45}
+.badge svg{flex:none;stroke-width:2}
+.legend .map-glyph.c0{color:var(--jade)}
+.legend .map-glyph.c1{color:var(--orange)}
+.legend .map-glyph.c2{color:var(--red)}
+.legend .map-glyph svg{stroke-width:2.2}
+.metric-icon{flex:none}
+.focus-stats button>span{gap:5px;white-space:nowrap}
+.focus-stats button{padding-inline:8px}
+.focus-stats button>span>.c0{color:var(--jade)}
+.focus-stats button>span>.c1{color:var(--orange)}
+.focus-stats button>span>.c2{color:var(--red)}
+.focus-stats button>span>.c3{color:var(--blue)}
+.focus-stats button>span>.c4{color:var(--violet)}
+.county-focus .metric-tabs button{gap:5px;padding-inline:9px}
+.metric-tabs .metric-icon{color:inherit}
+.county-workspace .map{container-type:inline-size}
+@container (max-width:855px){
+ .county-focus .metric-tabs .metric-icon{display:none}
+}
+/* Scoped counts double as list filters. Each ring shows the fraction of the whole scope. */
+.status-cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+.status-cards.warning-cards{grid-template-columns:repeat(5,minmax(0,1fr))}
+.choice.c0{--accent:#72e5ce}
+.status-cards .choice{
+ grid-column:auto;flex-direction:column;align-items:start;justify-content:center;
+ min-width:0;gap:6px;height:122px;padding:12px clamp(14px,1.36vw,26px);
+ text-align:left;white-space:nowrap
+}
+.status-cards .choice>.status-title{color:#deedf2;font-size:14px;font-weight:500;line-height:20px}
+.status-cards .choice b{line-height:1.1;color:var(--text);font-size:clamp(26px,2.15vw,40px)}
+.status-cards .choice small{font-size:12px;margin-left:6px}
+.status-cards .choice>.status-share{color:var(--muted);font-size:12px;gap:6px}
+.status-share em{font:400 13px var(--mono);color:var(--accent)}
+.status-cards .gauge{position:absolute;right:7%;width:clamp(56px,4.65vw,81px);aspect-ratio:1;display:grid;place-items:center;top:50%;transform:translateY(-50%)}
+.gauge .arc{width:100%;height:100%;position:absolute;inset:0}
+.gauge .ic{width:39%;height:39%;stroke-width:1.7;filter:drop-shadow(0 0 7px color-mix(in srgb,currentColor 34%,transparent))}
+.status-cards .choice.picked:after{top:14px;right:15px;width:6px;height:6px}
+.status-cards .picked>.status-title{color:var(--accent)}
+.count-note{font-size:12px;font-weight:400;color:var(--muted);padding-left:12px;border-left:1px solid #435863}
+.column-hint{gap:4px;cursor:help}
+.share-bar{display:inline-flex;flex-direction:column;gap:4px;min-width:55px;cursor:help}
+.share-bar span{color:#e0edf3}
+.share-bar i{height:3px;background:#2b4653;border-radius:3px;overflow:hidden}
+.share-bar i:before{content:'';display:block;width:var(--share);height:100%;border-radius:inherit;background:currentColor}
+.issue-label{vertical-align:middle}
+.issue-label small{font:400 11px var(--mono);color:#c1d7e0;border-radius:4px;background:#203744;padding:2px 4px}
+/* Production forecasts and the batch dialog */
+.mini-label{gap:6px}
+.pred .mini-label{gap:8px;color:#d0e4ee}
+.pred .mini-symbol{width:28px;height:28px;border-radius:9px}
+.pred .minis>div{padding-block:14px}
+.pred .minis b{margin-top:9px}
+.pctrl button,.tabs button{gap:6px}
+.pctrl [data-go="mode:1"] svg{color:var(--orange)}
+.pctrl [data-go="mode:2"] svg{color:var(--blue)}
+.pctrl [data-go="mode:0"] svg,.weather-state svg{color:var(--jade)}
+.basis .weather-state{color:inherit}
+.met-readings{padding:5px 12px;background:#0b1c24;border-radius:9px;margin:12px 0 0;font-size:12px}
+.met-readings>div{display:grid;grid-template-columns:1.15fr .8fr 1fr;align-items:center;gap:4px;padding:9px 0}
+.met-readings>div+div{border-top:1px solid #263c47}
+.met-readings>div>*:not(:first-child){text-align:right}
+.met-readings>div:first-child{color:var(--muted)}
+.met-readings span:first-child{display:flex;align-items:center;gap:6px}
+.met-readings b{font:400 14px var(--mono)}
+@media(max-height:825px) and (min-width:1060px){
+ .kpis .kpi .k-num{margin-block:4px 3px}
+ .k-symbol{width:26px;height:26px;border-radius:8px}
+ .status-cards .choice{height:103px;gap:5px}
+}
+@media(max-width:1260px){
+ .status-cards .choice{height:108px;padding-inline:14px}
+ .warning-cards .choice{padding-inline:12px}
+ .status-cards .gauge{right:6%;width:51px}
+ .warning-cards .gauge{width:45px;top:42%}
+ .status-cards .choice.picked:after{top:8px;right:9px;width:5px;height:5px}
+ .status-cards .choice>.status-share{font-size:11px;gap:4px}
+ .status-share em{font-size:12px}
+ .k-symbol{width:26px;height:26px;border-radius:8px}
+ .k-title .k-symbol .ic{width:17px;height:17px}
+ .k-title{gap:7px}
+ .focus-stats button>span{gap:3px;font-size:11px}
+ .focus-stats button>span svg{width:13px;height:13px}
+ .focus-stats button{padding-inline:6px}
+}
+@media(max-width:980px){
+ .kpis .kpi .k-num{margin-block:5px}
+ .status-cards .choice{padding-inline:11px}
+ .status-cards .gauge{width:43px}
+ .warning-cards .gauge{width:36px;top:41%}
+ .status-cards .choice>.status-title{font-size:13px}
+ .pred .mini-label{gap:5px;font-size:12px}
+ .pred .mini-symbol{width:23px;height:23px;border-radius:7px}
+ .pred .mini-symbol .ic{width:15px}
+}
+@media(max-width:750px){
+ .k-symbol{height:20px;width:20px;border-radius:6px}
+ .k-title{gap:4px}
+ .k-title .k-symbol .ic{width:14px;height:14px}
+ .kpis .kpi{padding-block:5px}
+ .status-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .status-cards.warning-cards{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .status-cards.warning-cards .choice{grid-column:span 2}
+ .status-cards.warning-cards .choice:nth-child(n+4){grid-column:span 3}
+ .status-cards .choice{height:88px;gap:4px;padding:8px 11px}
+ .status-cards .choice>.status-title{font-size:12px}
+ .status-cards .choice b{font-size:21px}
+ .status-cards .choice small{font-size:11px}
+ .status-cards .choice>.status-share{font-size:10px;gap:4px}
+ .status-share em{font-size:11px}
+ .status-cards .gauge{width:41px;top:45%}
+ .warning-cards .choice{padding-inline:7px}
+ .warning-cards .gauge{width:32px;top:39%;right:5%}
+ .count-note{display:none}
+ .legend .map-glyph .ic{width:13px;height:13px}
+ .pred .mini-label{font-size:11px;gap:4px;flex-wrap:wrap}
+ .pred .minis>div{padding:9px 3px}
+ .pred .minis b{margin-top:5px}
+ .tabs button,.pctrl button{gap:4px}
+ .tabs button{padding-inline:2px}
+ .mini-label{font-size:11px;gap:3px}
+ .mini-symbol .ic{width:14px}
+ .met-readings{padding:4px 7px;font-size:11px}
+ .met-readings span:first-child{gap:4px}
+ .focus-stats button>span{gap:4px}
+}
+@media(max-width:540px){
+ .k-title>.ic{display:none}
+ .kpis .kpi .k-num{margin-block:4px}
+ .pred .mini-label{flex-direction:column;gap:4px}
+ .tabs button{font-size:12px}
+ .county-workspace .map .legend{gap:6px}
+ .county-workspace .map .legend>span{gap:3px}
+}
+@media(max-width:380px){
+ .k-title{font-size:10px}
+ .k-symbol{width:17px;height:17px}
+ .warning-cards .gauge{width:27px}
+ .warning-cards .choice{padding-inline:5px}
+ .status-cards .choice>.status-share{font-size:9px;gap:3px}
+ .status-share em{font-size:10px}
+ .tabs .ic{width:13px}
+ .focus-stats button{padding-inline:4px}
+ .focus-stats button>span{font-size:10px}
+}
+
+.badge.c4,.kv b .badge.c4{color:var(--violet);background:#2d2a49}
+@media(max-width:540px){
+ .map .legend:has(>span:nth-child(4)){display:grid;grid-template-columns:auto auto;gap:2px 10px}
+ .map .legend:has(>span:nth-child(4)) span{font-size:10px}
+}
+@media(max-width:365px){
+ .map:not(.county-map) .legend{gap:5px;left:9px}
+ .map:not(.county-map) .legend>span{gap:3px;font-size:10px}
+}
+

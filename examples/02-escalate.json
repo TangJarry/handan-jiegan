@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "season": "2026 年夏收",
+  "crop": "小麦",
+  "sourceId": "邯郸复核练习",
+  "asOf": "2026-06-25 12:00",
+  "batches": [
+    {
+      "id": "TEST-01",
+      "name": "演示农户",
+      "code": 130425,
+      "town": "大街镇",
+      "village": "演示村",
+      "sow": "2025-10-14",
+      "waterEvents": 2,
+      "irrigated": true,
+      "hurt": false,
+      "historical": 500,
+      "previousDays": 235,
+      "ratio": 1,
+      "collect": 1,
+      "batch": "LOT1",
+      "plot": "F1",
+      "harvested": "2026-06-06",
+      "mu": 40,
+      "grain": 20000,
+      "uncut": 0,
+      "opening": 0,
+      "incoming": 0,
+      "lost": 0,
+      "stock": 0,
+      "due": "2026-07-10",
+      "reports": [
+        {
+          "kind": 1,
+          "time": "2026-06-09 14:00",
+          "request": 12000,
+          "confirmed": 12000,
+          "problem": -1,
+          "proof": "P1",
+          "proofWeight": 12000,
+          "netWeight": 12000,
+          "moisture": 15
+        },
+        {
+          "kind": 2,
+          "time": "2026-06-09 14:00",
+          "request": 4000,
+          "confirmed": 4000,
+          "problem": -1,
+          "proof": "P1b",
+          "proofWeight": 4000,
+          "netWeight": 4000,
+          "moisture": 15
+        }
+      ]
+    },
+    {
+      "id": "TEST-01",
+      "name": "演示农户",
+      "code": 130425,
+      "town": "大街镇",
+      "village": "演示村",
+      "sow": "2025-10-14",
+      "waterEvents": 2,
+      "irrigated": true,
+      "hurt": false,
+      "historical": 500,
+      "previousDays": 235,
+      "ratio": 1,
+      "collect": 1,
+      "batch": "LOT2",
+      "plot": "F2",
+      "harvested": "2026-06-06",
+      "mu": 40,
+      "grain": 20000,
+      "uncut": 0,
+      "opening": 0,
+      "incoming": 0,
+      "lost": 0,
+      "stock": 4000,
+      "due": "2026-07-10",
+      "reports": [
+        {
+          "kind": 1,
+          "time": "2026-06-09 14:00",
+          "request": 16000,
+          "confirmed": 16000,
+          "problem": -1,
+          "proof": "P2",
+          "proofWeight": 16000,
+          "netWeight": 16000,
+          "moisture": 15
+        }
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "TEST-01",
+      "name": "演示农户",
+      "code": 130425,
+      "town": "大街镇",
+      "village": "演示村",
+      "sow": "2025-10-14",
+      "waterEvents": 2,
+      "irrigated": true,
+      "hurt": false,
+      "historical": 500,
+      "previousDays": 235,
+      "ratio": 1,
+      "collect": 1,
+      "plot": "F3",
+      "uncut": 20,
+      "expectedHarvest": "2026-06-11"
+    }
+  ]
+}

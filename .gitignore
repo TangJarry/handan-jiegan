@@ -1,0 +1,12 @@
+node_modules/
+*.log
+handan-source*.zip
+/*preview.png
+/*preview.mp4
+/test/*.png
+/test/town-source/
+test-results/
+playwright-report/
+.env
+.env.*
+!.env.example
